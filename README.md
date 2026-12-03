@@ -2,6 +2,11 @@
 
 A single-page, mobile-first, responsive React landing page for Aarti Pandey Business Studio to facilitate local registration inquiries for small-business owners and operations teams in India.
 
+## Live Preview & Repository
+
+- **Live Deployment (Vercel):** https://aarti-pandey-business-studio.vercel.app/
+- **GitHub Repository:** https://github.com/aman0101-git/AartiPandeyBusinessStudio
+
 ## Tech Stack & Dependencies
 
 - **React** `^18.3.1` (`react`, `react-dom`)
